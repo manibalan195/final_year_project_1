@@ -1,0 +1,30 @@
+{
+  "Bank_Northeast": {
+    "n_samples": 5000,
+    "target_balance": {
+      "1": 0.8048,
+      "0": 0.1952
+    }
+  },
+  "Bank_Midwest": {
+    "n_samples": 5000,
+    "target_balance": {
+      "1": 0.8016,
+      "0": 0.1984
+    }
+  },
+  "Bank_South": {
+    "n_samples": 5000,
+    "target_balance": {
+      "1": 0.7986,
+      "0": 0.2014
+    }
+  },
+  "Bank_West": {
+    "n_samples": 5000,
+    "target_balance": {
+      "1": 0.8034,
+      "0": 0.1966
+    }
+  }
+}

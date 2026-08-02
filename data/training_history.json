@@ -1,0 +1,553 @@
+[
+  {
+    "round": 1,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.8184999823570251,
+    "global_val_auc": 0.5754252134271016,
+    "round_shapley": {
+      "Bank_Northeast": 0.025639439881123677,
+      "Bank_Midwest": 0.0,
+      "Bank_South": 0.023911997186279416,
+      "Bank_West": 0.025873776359698526
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.025639439881123677,
+      "Bank_Midwest": 0.0,
+      "Bank_South": 0.023911997186279416,
+      "Bank_West": 0.025873776359698526
+    }
+  },
+  {
+    "round": 2,
+    "active_banks": [
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.8184999823570251,
+    "global_val_auc": 0.6119808626611536,
+    "round_shapley": {
+      "Bank_Northeast": 0.0,
+      "Bank_Midwest": 0.037044937069927286,
+      "Bank_South": 0.035328432882161975,
+      "Bank_West": 0.03960749270906433
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.025639439881123677,
+      "Bank_Midwest": 0.037044937069927286,
+      "Bank_South": 0.05924043006844139,
+      "Bank_West": 0.06548126906876285
+    }
+  },
+  {
+    "round": 3,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South"
+    ],
+    "global_val_accuracy": 0.8184999823570251,
+    "global_val_auc": 0.6330669386147811,
+    "round_shapley": {
+      "Bank_Northeast": 0.04624169725241528,
+      "Bank_Midwest": 0.044109109083841136,
+      "Bank_South": 0.04271613227852472,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.07188113713353896,
+      "Bank_Midwest": 0.08115404615376842,
+      "Bank_South": 0.10195656234696611,
+      "Bank_West": 0.06548126906876285
+    }
+  },
+  {
+    "round": 4,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South"
+    ],
+    "global_val_accuracy": 0.8184999823570251,
+    "global_val_auc": 0.6459861568985799,
+    "round_shapley": {
+      "Bank_Northeast": 0.050178858614467005,
+      "Bank_Midwest": 0.04914054186559328,
+      "Bank_South": 0.04666675641851956,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.12205999574800597,
+      "Bank_Midwest": 0.1302945880193617,
+      "Bank_South": 0.14862331876548568,
+      "Bank_West": 0.06548126906876285
+    }
+  },
+  {
+    "round": 5,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.8184999823570251,
+    "global_val_auc": 0.654543435128763,
+    "round_shapley": {
+      "Bank_Northeast": 0.05234019542344078,
+      "Bank_Midwest": 0.05054796310974465,
+      "Bank_South": 0.0,
+      "Bank_West": 0.05165527659557758
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.17440019117144676,
+      "Bank_Midwest": 0.18084255112910635,
+      "Bank_South": 0.14862331876548568,
+      "Bank_West": 0.11713654566434042
+    }
+  },
+  {
+    "round": 6,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.8184999823570251,
+    "global_val_auc": 0.6605225913828123,
+    "round_shapley": {
+      "Bank_Northeast": 0.05448947182717386,
+      "Bank_Midwest": 0.0,
+      "Bank_South": 0.05187685148256035,
+      "Bank_West": 0.05415626807307813
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.22888966299862062,
+      "Bank_Midwest": 0.18084255112910635,
+      "Bank_South": 0.20050017024804603,
+      "Bank_West": 0.17129281373741856
+    }
+  },
+  {
+    "round": 7,
+    "active_banks": [
+      "Bank_Midwest",
+      "Bank_South"
+    ],
+    "global_val_accuracy": 0.8169999718666077,
+    "global_val_auc": 0.6631629787069337,
+    "round_shapley": {
+      "Bank_Northeast": 0.0,
+      "Bank_Midwest": 0.08228491950100203,
+      "Bank_South": 0.08087805920593172,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.22888966299862062,
+      "Bank_Midwest": 0.2631274706301084,
+      "Bank_South": 0.2813782294539777,
+      "Bank_West": 0.17129281373741856
+    }
+  },
+  {
+    "round": 8,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.8184999823570251,
+    "global_val_auc": 0.667023430282163,
+    "round_shapley": {
+      "Bank_Northeast": 0.04255016146919294,
+      "Bank_Midwest": 0.04213786389468075,
+      "Bank_South": 0.040366386696980366,
+      "Bank_West": 0.041969018221309
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.27143982446781356,
+      "Bank_Midwest": 0.30526533452478916,
+      "Bank_South": 0.32174461615095806,
+      "Bank_West": 0.21326183195872755
+    }
+  },
+  {
+    "round": 9,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South"
+    ],
+    "global_val_accuracy": 0.8140000104904175,
+    "global_val_auc": 0.6699616815682791,
+    "round_shapley": {
+      "Bank_Northeast": 0.05839437861706984,
+      "Bank_Midwest": 0.05633457359175135,
+      "Bank_South": 0.05523272935945787,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.3298342030848834,
+      "Bank_Midwest": 0.3615999081165405,
+      "Bank_South": 0.37697734551041595,
+      "Bank_West": 0.21326183195872755
+    }
+  },
+  {
+    "round": 10,
+    "active_banks": [
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.8075000047683716,
+    "global_val_auc": 0.671757279576461,
+    "round_shapley": {
+      "Bank_Northeast": 0.0,
+      "Bank_Midwest": 0.056970689849570266,
+      "Bank_South": 0.05654745376797915,
+      "Bank_West": 0.058239135958911614
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.3298342030848834,
+      "Bank_Midwest": 0.4185705979661108,
+      "Bank_South": 0.4335247992783951,
+      "Bank_West": 0.27150096791763917
+    }
+  },
+  {
+    "round": 11,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.8034999966621399,
+    "global_val_auc": 0.6740560489102723,
+    "round_shapley": {
+      "Bank_Northeast": 0.04444350485473386,
+      "Bank_Midwest": 0.04337629922819012,
+      "Bank_South": 0.042086957765582744,
+      "Bank_West": 0.04414928706176552
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.3742777079396173,
+      "Bank_Midwest": 0.46194689719430093,
+      "Bank_South": 0.47561175704397785,
+      "Bank_West": 0.3156502549794047
+    }
+  },
+  {
+    "round": 12,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South"
+    ],
+    "global_val_accuracy": 0.8004999756813049,
+    "global_val_auc": 0.6751987021882063,
+    "round_shapley": {
+      "Bank_Northeast": 0.05952791647243808,
+      "Bank_Midwest": 0.05797044134912741,
+      "Bank_South": 0.05770034436664082,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.4338056244120554,
+      "Bank_Midwest": 0.5199173385434284,
+      "Bank_South": 0.5333121014106187,
+      "Bank_West": 0.3156502549794047
+    }
+  },
+  {
+    "round": 13,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.7960000038146973,
+    "global_val_auc": 0.6760047860175589,
+    "round_shapley": {
+      "Bank_Northeast": 0.04493139031790671,
+      "Bank_Midwest": 0.043828564424721474,
+      "Bank_South": 0.042587745057617886,
+      "Bank_West": 0.04465708621731281
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.4787370147299621,
+      "Bank_Midwest": 0.5637459029681499,
+      "Bank_South": 0.5758998464682366,
+      "Bank_West": 0.3603073411967175
+    }
+  },
+  {
+    "round": 14,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.7919999957084656,
+    "global_val_auc": 0.6770599312388617,
+    "round_shapley": {
+      "Bank_Northeast": 0.044740597511742114,
+      "Bank_Midwest": 0.044288192077940526,
+      "Bank_South": 0.04317653123673002,
+      "Bank_West": 0.044854610412449
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.5234776122417042,
+      "Bank_Midwest": 0.6080340950460904,
+      "Bank_South": 0.6190763777049666,
+      "Bank_West": 0.40516195160916646
+    }
+  },
+  {
+    "round": 15,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.7914999723434448,
+    "global_val_auc": 0.6777280215942958,
+    "round_shapley": {
+      "Bank_Northeast": 0.0451870428615583,
+      "Bank_Midwest": 0.04414115330009144,
+      "Bank_South": 0.043716234371257434,
+      "Bank_West": 0.04468359106138861
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.5686646551032625,
+      "Bank_Midwest": 0.6521752483461818,
+      "Bank_South": 0.662792612076224,
+      "Bank_West": 0.4498455426705551
+    }
+  },
+  {
+    "round": 16,
+    "active_banks": [
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.7864999771118164,
+    "global_val_auc": 0.678195853127824,
+    "round_shapley": {
+      "Bank_Northeast": 0.0,
+      "Bank_Midwest": 0.059339437581232425,
+      "Bank_South": 0.058263677481204014,
+      "Bank_West": 0.0605927380653876
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.5686646551032625,
+      "Bank_Midwest": 0.7115146859274142,
+      "Bank_South": 0.721056289557428,
+      "Bank_West": 0.5104382807359427
+    }
+  },
+  {
+    "round": 17,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest"
+    ],
+    "global_val_accuracy": 0.7894999980926514,
+    "global_val_auc": 0.6792005129318396,
+    "round_shapley": {
+      "Bank_Northeast": 0.0910996733593501,
+      "Bank_Midwest": 0.08810083957248949,
+      "Bank_South": 0.0,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.6597643284626126,
+      "Bank_Midwest": 0.7996155254999037,
+      "Bank_South": 0.721056289557428,
+      "Bank_West": 0.5104382807359427
+    }
+  },
+  {
+    "round": 18,
+    "active_banks": [
+      "Bank_Midwest",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.7839999794960022,
+    "global_val_auc": 0.679666661618125,
+    "round_shapley": {
+      "Bank_Northeast": 0.0,
+      "Bank_Midwest": 0.08866964194059213,
+      "Bank_South": 0.0,
+      "Bank_West": 0.09099701967753282
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.6597643284626126,
+      "Bank_Midwest": 0.8882851674404958,
+      "Bank_South": 0.721056289557428,
+      "Bank_West": 0.6014353004134755
+    }
+  },
+  {
+    "round": 19,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.784500002861023,
+    "global_val_auc": 0.6803987001687897,
+    "round_shapley": {
+      "Bank_Northeast": 0.04655702075455501,
+      "Bank_Midwest": 0.04397581355847587,
+      "Bank_South": 0.0440065255206589,
+      "Bank_West": 0.045859340335099814
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.7063213492171676,
+      "Bank_Midwest": 0.9322609809989717,
+      "Bank_South": 0.7650628150780868,
+      "Bank_West": 0.6472946407485753
+    }
+  },
+  {
+    "round": 20,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.7860000133514404,
+    "global_val_auc": 0.680338117668045,
+    "round_shapley": {
+      "Bank_Northeast": 0.0456003922155974,
+      "Bank_Midwest": 0.04457525777012648,
+      "Bank_South": 0.04431946498920455,
+      "Bank_West": 0.045843002693116586
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.751921741432765,
+      "Bank_Midwest": 0.9768362387690982,
+      "Bank_South": 0.8093822800672914,
+      "Bank_West": 0.6931376434416919
+    }
+  },
+  {
+    "round": 21,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_Midwest",
+      "Bank_South"
+    ],
+    "global_val_accuracy": 0.784500002861023,
+    "global_val_auc": 0.6802809008617859,
+    "round_shapley": {
+      "Bank_Northeast": 0.060743493130897976,
+      "Bank_Midwest": 0.06003333159439115,
+      "Bank_South": 0.05950407613649681,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.812665234563663,
+      "Bank_Midwest": 1.0368695703634894,
+      "Bank_South": 0.8688863562037882,
+      "Bank_West": 0.6931376434416919
+    }
+  },
+  {
+    "round": 22,
+    "active_banks": [
+      "Bank_Midwest",
+      "Bank_South"
+    ],
+    "global_val_accuracy": 0.7835000157356262,
+    "global_val_auc": 0.6796784415488253,
+    "round_shapley": {
+      "Bank_Northeast": 0.0,
+      "Bank_Midwest": 0.0907420683202324,
+      "Bank_South": 0.08893637322859288,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.812665234563663,
+      "Bank_Midwest": 1.1276116386837218,
+      "Bank_South": 0.9578227294323811,
+      "Bank_West": 0.6931376434416919
+    }
+  },
+  {
+    "round": 23,
+    "active_banks": [
+      "Bank_Midwest"
+    ],
+    "global_val_accuracy": 0.7799999713897705,
+    "global_val_auc": 0.6786384419527086,
+    "round_shapley": {
+      "Bank_Northeast": 0.0,
+      "Bank_Midwest": 0.17863844195270862,
+      "Bank_South": 0.0,
+      "Bank_West": 0.0
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.812665234563663,
+      "Bank_Midwest": 1.3062500806364303,
+      "Bank_South": 0.9578227294323811,
+      "Bank_West": 0.6931376434416919
+    }
+  },
+  {
+    "round": 24,
+    "active_banks": [
+      "Bank_Northeast",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.7730000019073486,
+    "global_val_auc": 0.6797137813409263,
+    "round_shapley": {
+      "Bank_Northeast": 0.060627657145677895,
+      "Bank_Midwest": 0.0,
+      "Bank_South": 0.058992350337382794,
+      "Bank_West": 0.06009377385786561
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.8732928917093409,
+      "Bank_Midwest": 1.3062500806364303,
+      "Bank_South": 1.016815079769764,
+      "Bank_West": 0.7532314172995576
+    }
+  },
+  {
+    "round": 25,
+    "active_banks": [
+      "Bank_Midwest",
+      "Bank_South",
+      "Bank_West"
+    ],
+    "global_val_accuracy": 0.7804999947547913,
+    "global_val_auc": 0.6802295740208775,
+    "round_shapley": {
+      "Bank_Northeast": 0.0,
+      "Bank_Midwest": 0.05941123906359649,
+      "Bank_South": 0.059541659724921835,
+      "Bank_West": 0.061276675232359155
+    },
+    "cumulative_shapley": {
+      "Bank_Northeast": 0.8732928917093409,
+      "Bank_Midwest": 1.365661319700027,
+      "Bank_South": 1.0763567394946858,
+      "Bank_West": 0.8145080925319167
+    }
+  }
+]
